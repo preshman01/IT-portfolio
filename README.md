@@ -21,7 +21,11 @@ Hands-on IT Technician with experience in:
 - Active Directory
 - Printer Support
 - Cabling
-
+- Network Rack Installation
+- Switch Configuration
+- Structured Cabling
+- Patch Panels
+- PoE Devices
 ---
 
 ## Projects
@@ -37,7 +41,8 @@ Installed and configured PoE surveillance cameras.
 
 ### Network Troubleshooting
 Resolved printer, docking station, and connectivity issues.
-
+### Network Rack & Switch Installation
+Installed and organized network racks, switches, patch panels, and structured cabling for office environments. Assisted with cable management, device connectivity, and network troubleshooting.
 ---
 
 ## Certifications
